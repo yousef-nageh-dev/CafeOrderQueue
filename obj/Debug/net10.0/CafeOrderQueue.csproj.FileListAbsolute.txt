@@ -1,0 +1,15 @@
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\bin\Debug\net10.0\CafeOrderQueue.exe
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\bin\Debug\net10.0\CafeOrderQueue.deps.json
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\bin\Debug\net10.0\CafeOrderQueue.runtimeconfig.json
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\bin\Debug\net10.0\CafeOrderQueue.dll
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\bin\Debug\net10.0\CafeOrderQueue.pdb
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\CafeOrderQueue.GeneratedMSBuildEditorConfig.editorconfig
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\CafeOrderQueue.AssemblyInfoInputs.cache
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\CafeOrderQueue.AssemblyInfo.cs
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\CafeOrderQueue.csproj.CoreCompileInputs.cache
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\CafeOrderQueue.dll
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\refint\CafeOrderQueue.dll
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\CafeOrderQueue.pdb
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\CafeOrderQueue.genruntimeconfig.cache
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\ref\CafeOrderQueue.dll
+F:\MyProjectC#\CafeOrderQueue\CafeOrderQueue\obj\Debug\net10.0\CafeOrde.45C70907.Up2Date
